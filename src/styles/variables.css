@@ -1,0 +1,70 @@
+/* 全局 CSS 变量 - 主题系统 */
+:root {
+  /* 主要颜色 */
+  --my-primary: #409eff;
+  --my-success: #67c23a;
+  --my-warning: #e6a23c;
+  --my-danger: #f56c6c;
+  --my-info: #909399;
+  
+  /* 文字颜色 */
+  --my-text-primary: #303133;
+  --my-text-regular: #606266;
+  --my-text-secondary: #909399;
+  --my-text-placeholder: #c0c4cc;
+  
+  /* 边框 */
+  --my-border-color: #dcdfe6;
+  --my-border-color-light: #e4e7ed;
+  --my-border-color-lighter: #ebeef5;
+  --my-border-color-extra-light: #f2f6fc;
+  
+  /* 背景 */
+  --my-bg-color: #fff;
+  --my-bg-color-page: #f2f3f5;
+  
+  /* 尺寸 */
+  --my-font-size-extra-large: 20px;
+  --my-font-size-large: 18px;
+  --my-font-size-medium: 16px;
+  --my-font-size-base: 14px;
+  --my-font-size-small: 13px;
+  --my-font-size-extra-small: 12px;
+  
+  /* 圆角 */
+  --my-border-radius-base: 4px;
+  --my-border-radius-small: 2px;
+  --my-border-radius-round: 20px;
+  --my-border-radius-circle: 100%;
+  
+  /* 间距 */
+  --my-spacing-base: 16px;
+  --my-spacing-small: 12px;
+  --my-spacing-extra-small: 8px;
+  
+  /* 阴影 */
+  --my-box-shadow-light: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  --my-box-shadow-base: 0 2px 4px rgba(0, 0, 0, 0.12), 0 0 6px rgba(0, 0, 0, 0.04);
+  --my-box-shadow-dark: 0 2px 16px 0 rgba(0, 0, 0, 0.2);
+  
+  /* 动画 */
+  --my-transition-fast: 0.2s;
+  --my-transition-base: 0.3s;
+}
+
+/* 暗色主题 */
+[data-theme="dark"] {
+  --my-primary: #337ecc;
+  --my-text-primary: #e5eaf3;
+  --my-text-regular: #cfd3dc;
+  --my-text-secondary: #a3a6ad;
+  --my-text-placeholder: #8d9095;
+  
+  --my-border-color: #5c5f66;
+  --my-border-color-light: #515359;
+  --my-border-color-lighter: #47484d;
+  --my-border-color-extra-light: #3c3d42;
+  
+  --my-bg-color: #1d1e1f;
+  --my-bg-color-page: #1a1a1a;
+}

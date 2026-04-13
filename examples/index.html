@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My UI Components - 示例</title>
+  </head>
+  <body>
+    <div id="app">
+      <h1>My UI Components 示例</h1>
+      
+      <section>
+        <h2>Button 按钮</h2>
+        <div class="demo-block">
+          <my-button type="primary">主要按钮</my-button>
+          <my-button type="success">成功按钮</my-button>
+          <my-button type="warning">警告按钮</my-button>
+          <my-button type="danger">危险按钮</my-button>
+          <my-button type="info">信息按钮</my-button>
+          <my-button>默认按钮</my-button>
+        </div>
+        
+        <div class="demo-block">
+          <my-button type="primary" plain>朴素按钮</my-button>
+          <my-button type="success" plain>朴素按钮</my-button>
+        </div>
+        
+        <div class="demo-block">
+          <my-button type="primary" round>圆角按钮</my-button>
+          <my-button type="primary" circle>圆</my-button>
+        </div>
+        
+        <div class="demo-block">
+          <my-button type="primary" size="large">大型按钮</my-button>
+          <my-button type="primary">默认按钮</my-button>
+          <my-button type="primary" size="small">小型按钮</my-button>
+        </div>
+        
+        <div class="demo-block">
+          <my-button type="primary" loading>加载中</my-button>
+          <my-button type="primary" disabled>禁用按钮</my-button>
+        </div>
+      </section>
+      
+      <section>
+        <h2>Input 输入框</h2>
+        <div class="demo-block">
+          <my-input v-model="inputValue" placeholder="请输入内容" style="width: 300px;"></my-input>
+          <p>输入值: {{ inputValue }}</p>
+        </div>
+        
+        <div class="demo-block">
+          <my-input v-model="inputValue2" placeholder="可清空" clearable style="width: 300px;"></my-input>
+        </div>
+        
+        <div class="demo-block">
+          <my-input v-model="inputValue3" placeholder="显示字数限制" maxlength="20" show-word-limit style="width: 300px;"></my-input>
+        </div>
+      </section>
+      
+      <section>
+        <h2>Card 卡片</h2>
+        <div class="demo-block">
+          <my-card header="卡片标题" style="width: 400px;">
+            <p>这是卡片的内容区域</p>
+            <p>可以放置任何内容</p>
+          </my-card>
+        </div>
+      </section>
+      
+      <section>
+        <h2>Modal 对话框</h2>
+        <div class="demo-block">
+          <my-button type="primary" @click="modalVisible = true">打开对话框</my-button>
+          
+          <my-modal v-model="modalVisible" title="对话框标题">
+            <p>这是对话框的内容</p>
+            <p>可以放置任何内容</p>
+            <template #footer>
+              <my-button @click="modalVisible = false">取消</my-button>
+              <my-button type="primary" @click="handleConfirm">确定</my-button>
+            </template>
+          </my-modal>
+        </div>
+      </section>
+      
+      <section>
+        <h2>Select 选择器</h2>
+        <div class="demo-block">
+          <my-select 
+            v-model="selectValue" 
+            :options="selectOptions" 
+            placeholder="请选择" 
+            style="width: 300px;"
+          ></my-select>
+          <p>选中值: {{ selectValue }}</p>
+        </div>
+        
+        <div class="demo-block">
+          <my-select 
+            v-model="selectValue2" 
+            :options="selectOptions" 
+            placeholder="可搜索" 
+            filterable
+            style="width: 300px;"
+          ></my-select>
+        </div>
+      </section>
+    </div>
+    
+    <script type="module" src="/examples/main.ts"></script>
+  </body>
+</html>
